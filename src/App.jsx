@@ -1,8 +1,7 @@
 import React from "react";
 import Loginstatus from "./Loginstatus";
 
-function App() {
-return <Loginstatus/>;
-}
-
+<div>
+<Loginstatus />
+</div>
 export default App;
